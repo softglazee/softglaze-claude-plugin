@@ -21,7 +21,7 @@ Group: $group (empty means every group).
    "fail" or "warn".
 4. For each distinct proxy those profiles use, call get_proxy_health. If a proxy was last checked
    more than a day ago, call check_proxy on it.
-5. Report one table: profile, CAPTCHA risk grade, proxy (name, country, last status, latency), and
+5. Report one table: profile, health grade, proxy (name, country, last status, latency), and
    the problems found.
 6. Under the table, list the fixes in order of impact, each with the exact tool call you would make.
    Do not apply any fix until the user says which ones to apply.

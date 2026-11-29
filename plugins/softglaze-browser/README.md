@@ -1,9 +1,9 @@
 # SoftGlaze Browser for Claude
 
 Work with your [SoftGlaze Browser](https://browser.softglaze.com) profiles from Claude. Ask Claude to
-check which profiles and proxies have problems, find out why a profile keeps getting CAPTCHAs, fix
-timezone and language settings that disagree with a proxy, write and run macros, warm up new
-profiles, or open your own site from several countries and compare what each visitor sees.
+check which profiles and proxies have problems, fix timezone and language settings that disagree
+with a proxy, write and run macros, review who on your team used which profiles, or open your own
+site from several countries and compare what each visitor sees.
 
 This plugin is a set of skills: written instructions that teach Claude how to use SoftGlaze's own AI
 tools well. The tools themselves live inside the SoftGlaze Browser app on your computer, and you
@@ -38,18 +38,15 @@ to press **Allow** in the SoftGlaze app, and you can press **Stop all AI** there
 
 ## Use it
 
-Ask in plain words, for example "Run a SoftGlaze health check on the Clients DE group" or "Why does
-profile Shop-UK-3 get CAPTCHAs?". The plugin also has a skill for each of SoftGlaze's twelve ready-made
-workflows, which you can run by name in Claude Code and Cowork:
+Ask in plain words, for example "Run a SoftGlaze health check on the Clients DE group" or "Does my
+shop show the right prices in Germany and France?". The plugin also has a skill for nine of SoftGlaze's
+ready-made workflows, which you can run by name in Claude Code and Cowork:
 
 | Skill | What it does |
 |---|---|
 | `/softglaze-browser:daily-health-check [group]` | Profiles and proxies with problems, and the fix for each |
-| `/softglaze-browser:diagnose-captcha <profile>` | Why one profile gets CAPTCHAs, and the smallest fix |
 | `/softglaze-browser:create-geo-profiles <count> <country> <group>` | New profiles, each with a working proxy from that country |
 | `/softglaze-browser:fix-proxy-mismatches [group]` | Timezone, language and location that disagree with the proxy |
-| `/softglaze-browser:rotate-bad-proxies [group]` | Rotate or replace failing and blocklisted proxies |
-| `/softglaze-browser:warm-up-profiles <group> [sites] [days]` | A Cookie Warmer plan and run |
 | `/softglaze-browser:write-macro "<goal>" <site>` | A macro written, saved and dry-run on one profile |
 | `/softglaze-browser:run-macro-on-group <macro> <group> [at once]` | A macro across a group, within your plan's limits |
 | `/softglaze-browser:qa-test-site <url> <countries>` | Your own site or ad as visitors from each country see it |
@@ -57,10 +54,18 @@ workflows, which you can run by name in Claude Code and Cowork:
 | `/softglaze-browser:team-access-review` | Who used which profiles and groups (read only) |
 | `/softglaze-browser:weekly-report` | A one-page weekly report |
 
+## Responsible use
+
+SoftGlaze Browser keeps each profile's cookies, storage and proxy separate, for people and teams who
+work with many accounts and sites they are allowed to use. Use it, and these skills, only with
+accounts and sites you have permission to use and within each site's terms. The skills do not solve
+or get past CAPTCHAs, do not create fake sign-ups, reviews or engagement, and do not try to hide
+automation or account links from a site.
+
 ## What it runs and what data it sends
 
-- **What runs:** nothing. This plugin contains only Markdown skills, this README, a license and an
-  icon. It has no scripts, no hooks and no MCP server of its own.
+- **What runs:** nothing. This plugin contains only Markdown skills, this README and a license. It
+  has no scripts, no hooks and no MCP server of its own.
 - **What Claude sees:** when you have connected SoftGlaze's tools, Claude sees the results of the
   tools it calls, such as profile names, groups, proxy countries and check results, and page text
   and screenshots from profiles it opens. SoftGlaze never gives AI apps cookies, 2FA codes, proxy

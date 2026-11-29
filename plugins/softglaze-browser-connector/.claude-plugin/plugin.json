@@ -12,7 +12,6 @@
   "repository": "https://github.com/softglazee/softglaze-claude-plugin",
   "license": "MIT",
   "keywords": ["softglaze", "browser-profiles", "mcp"],
-  "icon": "./assets/icon.png",
   "userConfig": {
     "token": {
       "type": "string",
