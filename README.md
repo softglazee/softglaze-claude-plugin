@@ -90,7 +90,7 @@ This repository is also a Claude plugin marketplace with three plugins:
 
 | Plugin | Folder | What it does |
 |---|---|---|
-| `softglaze-browser` | `plugins/softglaze-browser` | Skills only: how to use SoftGlaze Browser's MCP tools, and nine SoftGlaze workflows as skills. This is the folder listed in Claude's directory. |
+| `softglaze-browser` | `plugins/softglaze-browser` | Skills only: how to use SoftGlaze Browser's MCP tools, and the twelve SoftGlaze workflows as skills. This is the folder listed in Claude's directory. |
 | `softglaze-browser-connector` | `plugins/softglaze-browser-connector` | The local MCP bridge to the app on 127.0.0.1, for Claude Code. Only in this marketplace. |
 | `softglaze-proxy` | `plugins/softglaze-proxy` | Skills for the SoftGlaze Proxy Switcher extension's tools and for setting up the SoftGlaze Proxy Bridge (no server of its own). |
 

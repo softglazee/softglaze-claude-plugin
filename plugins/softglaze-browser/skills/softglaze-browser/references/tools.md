@@ -16,7 +16,7 @@ Approval rules:
 | workspace_summary | read | none | Counts, running profiles, plan limits and this token's scope |
 | list_profiles | read | none | Profiles with group, proxy and status (paged; filter by group, search, status, tag) |
 | get_profile | read | none | One profile in detail |
-| profile_health | read | none | Health grade and the factors behind it (settings that disagree, proxy checks); live: true tests the proxy now |
+| profile_health | read | none | CAPTCHA risk grade and the factors behind it; live: true tests the proxy now |
 | list_sessions | read | none | Running profiles |
 | list_proxies | read | none | Proxies with status, country, latency, blocklist flag |
 | check_proxy | read | none | Tests a proxy now: exit IP, country, ISP, speed |
@@ -24,7 +24,7 @@ Approval rules:
 | list_groups | read | none | Groups |
 | list_macros | read | none | Saved macros |
 | get_macro | read | none | One macro's steps (typed values hidden) |
-| get_run_status | read | none | Progress of a macro run |
+| get_run_status | read | none | Progress of a macro run or warm-up |
 | get_activity | read | none | Recent activity log |
 | read_memory | read | none | The workspace memory |
 | create_profile | operate | ask | Creates one profile |
@@ -34,12 +34,14 @@ Approval rules:
 | stop_profile | operate | self | Closes a running profile (cookies and history are kept) |
 | stop_all_profiles | operate | always | Closes every running profile |
 | assign_proxy | operate | ask | Assigns proxies to profiles |
+| rotate_proxy_ip | operate | ask | Gets a new IP through the vendor's rotation link |
 | find_free_proxies | operate | ask | Searches public lists; results go to the "Free proxies" group |
 | create_group | operate | ask | Creates a group |
 | move_profiles_to_group | operate | ask | Moves profiles to a group |
 | save_macro | operate | ask | Saves a macro (steps are validated) |
 | run_macro | operate | ask | Runs a macro on one or more profiles, within the plan's parallel limit |
-| stop_run | operate | self | Stops a macro run |
+| stop_run | operate | self | Stops a macro run or warm-up |
+| start_warmer | operate | ask | Cookie Warmer: visits sites so profiles build normal history |
 | update_memory | operate | ask | Changes the workspace memory (never pre-approved) |
 | page_navigate | operate | page | Opens an http(s) URL in a running Chromium profile |
 | page_snapshot | operate | page | Accessibility tree with selector hints (changes nothing) |
